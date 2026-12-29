@@ -1,0 +1,11 @@
+{
+  "model": "historical median by department and priority",
+  "train_n": 13150,
+  "test_n": 7755,
+  "global_median_baseline_MAE_days": 35.21,
+  "segment_median_MAE_days": 26.73,
+  "training_outcomes_before": "2026-01-01",
+  "test_referrals_from": "2026-01-01",
+  "test_referrals_until_exclusive": "2026-07-01",
+  "limitations": "Synthetic data; attended appointments only; censored/open/refused pathways excluded; not for real scheduling or clinical decisions."
+}

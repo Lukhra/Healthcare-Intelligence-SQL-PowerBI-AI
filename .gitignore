@@ -1,0 +1,7 @@
+Healthcare_Analytics.sqlite
+Healthcare_Analytics.sqlite-*
+csv/
+view_exports/
+ai_delay_training_and_test.csv
+__pycache__/
+*.pyc
